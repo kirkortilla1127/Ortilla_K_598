@@ -25,7 +25,7 @@ class MyApp extends StatelessWidget {
         
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const ChatPage(username: 'kirkort11'),
+      home: const ChatPage(username: 'kirkort1106'),
     );
   }
 }

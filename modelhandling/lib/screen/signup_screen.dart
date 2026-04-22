@@ -29,7 +29,7 @@ class _RegisterPageState extends State<RegisterPage> {
       showMessage('Password do not match');
       return;
     }
-
+//test
     // check password length
     if (passwordController.text.length < 4) {
       showMessage('Password must be at least 4 characters');
